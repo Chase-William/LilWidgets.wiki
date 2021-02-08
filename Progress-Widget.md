@@ -178,9 +178,11 @@ public float TextMargin
 	set => SetValue(TextMarginProperty, value);
 }
 ```
-<br/>
+
 ## Visual Aid
-<br/>
+
+<br/><br/>
+
 <p align="center">
     <img src="https://github.com/ChaseRoth/LilWidgets/blob/main/Resources/Sceenshots/ProgressWidget/screenshot_breakdown1.png" alt="Lil Widgets Properties Breakdown" width="50%"/>
 </p>

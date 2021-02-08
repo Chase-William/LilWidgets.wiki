@@ -1,7 +1,7 @@
 
 Progress Widget Example Page | Progress Widget Test Page
 -------------------------|-------------------------
-![Progress Widget Example Page](https://raw.githubusercontent.com/ChaseRoth/LilWidgetsTester/main/Resources/Sceenshots/ProgressWidget/screenshot_example1.png)  |  ![Progress Widget Testing Page](https://raw.githubusercontent.com/ChaseRoth/LilWidgetsTester/main/Resources/Sceenshots/ProgressWidget/screenshot_test1.png)
+![Progress Widget Example Page](https://raw.githubusercontent.com/ChaseRoth/LilWidgets/main/Resources/Sceenshots/ProgressWidget/screenshot_example1.png)  |  ![Progress Widget Testing Page](https://raw.githubusercontent.com/ChaseRoth/LilWidgets/main/Resources/Sceenshots/ProgressWidget/screenshot_test1.png)
 
 The *Progress Widget* is designed to show a percentage of a goal or objective. This can be anything from a quiz score where the user attained a 90%, or even a loading bar where the loading process’s progress can be given.
 

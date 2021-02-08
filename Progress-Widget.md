@@ -183,5 +183,8 @@ public float TextMargin
 
 <p align="center">
     <img src="https://github.com/ChaseRoth/LilWidgets/blob/main/Resources/Sceenshots/ProgressWidget/screenshot_breakdown1.png" alt="Lil Widgets Properties Breakdown" width="50%"/>
+
+I am testing to see how this text is positioned and also how it changes in respect to the viewport width.
+
 </p>
 

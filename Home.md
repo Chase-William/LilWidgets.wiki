@@ -1,6 +1,6 @@
 ### Available Widgets
 
-- <a href="https://github.com/ChaseRoth/LilWidgets/wiki/Progress-Widget">Progress Widget</a>
+- <a href="https://github.com/ChaseRoth/LilWidgets/wiki/Progress-Widget">*Progress Widget*</a>
 
 ### Coming Soon:
 

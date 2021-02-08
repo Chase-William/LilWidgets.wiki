@@ -1,6 +1,6 @@
 <br/><br/><br/>
 <p align="center">
-    <img src="https://raw.githubusercontent.com/ChaseRoth/LilWidgetsTester/main/Resources/Branding/lilwidgets_logo_noborder.png" alt="Lil Widgets Icon" width="50%"/>
+    <img src="https://raw.githubusercontent.com/ChaseRoth/LilWidgets/main/Resources/Branding/lilwidgets_logo_noborder.png" alt="Lil Widgets Icon" width="50%"/>
 </p>
 <br/><br/><br/>
 
@@ -26,7 +26,7 @@ The *Progress Widget* is designed to show a percentage of a goal or objective. T
 
 Progress Widget Example Page | Progress Widget Test Page
 -------------------------|-------------------------
-![Progress Widget Example Page](https://raw.githubusercontent.com/ChaseRoth/LilWidgetsTester/main/Resources/Sceenshots/ProgressWidget/screenshot_example1.png)  |  ![Progress Widget Testing Page](https://raw.githubusercontent.com/ChaseRoth/LilWidgetsTester/main/Resources/Sceenshots/ProgressWidget/screenshot_test1.png)
+![Progress Widget Example Page](https://raw.githubusercontent.com/ChaseRoth/LilWidgets/main/Resources/Sceenshots/ProgressWidget/screenshot_example1.png)  |  ![Progress Widget Testing Page](https://raw.githubusercontent.com/ChaseRoth/LilWidgets/main/Resources/Sceenshots/ProgressWidget/screenshot_test1.png)
 
 ## How to Implement
 
@@ -53,4 +53,4 @@ A more customized implementation would look as follows:
                           ProgressArcColor="#DB3A34"/>
 ```
 
-Find out more on the <a href="https://github.com/ChaseRoth/LilWidgetsTester/wiki/Progress-Widget">*Progress Widget*</a> wiki page.
+Find out more on the <a href="https://github.com/ChaseRoth/LilWidgets/wiki/Progress-Widget">*Progress Widget*</a> wiki page.

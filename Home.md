@@ -1,9 +1,3 @@
-<br/><br/><br/>
-<p align="center">
-    <img src="https://raw.githubusercontent.com/ChaseRoth/LilWidgets/main/Resources/Branding/lilwidgets_logo_noborder.png" alt="Lil Widgets Icon" width="50%"/>
-</p>
-<br/><br/><br/>
-
 # LilWidgets
 LilWidgets is an early staged Xamarin.Forms library that provides customizable controls (widgets) that are not otherwise available by default.
 
@@ -12,7 +6,7 @@ The plan for LilWidgets is to empower Xamarin.Forms developers by providing uniq
 
 ### Available
 
-- Progress Widget
+- <a href="https://github.com/ChaseRoth/LilWidgets/wiki/Progress-Widget">Progress Widget</a>
 
 ### Coming Soon:
 

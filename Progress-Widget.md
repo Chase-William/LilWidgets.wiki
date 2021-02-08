@@ -179,9 +179,9 @@ public float TextMargin
 }
 ```
 
-## Visual Aid
+## A Visual Aid
 
-<br/><br/>
+Below is a visual guide of how some of the more convoluted properties impact the UI.
 
 <p align="center">
     <img src="https://github.com/ChaseRoth/LilWidgets/blob/main/Resources/Sceenshots/ProgressWidget/screenshot_breakdown1.png" alt="Lil Widgets Properties Breakdown" width="50%"/>

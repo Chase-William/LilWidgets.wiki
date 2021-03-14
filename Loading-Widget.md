@@ -65,3 +65,6 @@ The *IsAnimating* property determines whether the animation is running. You will
 ### ArcLength
 
 The *ArcLength* property determines the length in degrees of the loading arc. For example setting this property the value of 180° will be half of a circle or half of 360°. Therefore, your *loading widget*'s arc will take up half of the loading circle.
+
+#### Notes:
+- The acceptable range of values for *ArcLength* are 0 to 359 *[0,359]* inclusive. Attempting to assign values outside this range will result in a `System.Reflection.TargetInvocationException`. This is in-place because testing found that values outside the acceptable range result in weird artifacting and flickering.

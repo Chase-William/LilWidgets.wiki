@@ -31,7 +31,7 @@ A more customized implementation would look as follows:
                           ProgressArcColor="#DB3A34"/>
 ```
 
-## Main Properties (Bindable)
+## Main Properties *(Bindable)*
 
 - <a href="#ppv">PercentProgressValue<a/>
 - <a href="#pac">ProgressArcColor</a>

@@ -59,7 +59,7 @@ The *ShadowColor* property determines the color of the shadow used around the lo
 <a name="ia"></a>
 ### IsAnimating
 
-The *IsAnimating* property determines whether the animation is running. You will most likely want to set this to 'true' inside 'OnAppearing' and to 'false' when loading is not longer needed. **IMPORTANT** remember to set this property to 'false' inside 'OnDisappearing' when leaving the page if the loading widget is still running.
+The *IsAnimating* property determines whether the animation is running. You will most likely want to set this to `true` inside `OnAppearing` and to `false` when loading is not longer needed. **IMPORTANT:** Remember to set *IsAnimating* to `false` inside `OnDisappearing` when leaving the page if the *loading widget*'s animation is still running.
 
 <a name="al"></a>
 ### ArcLength

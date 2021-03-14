@@ -1,10 +1,10 @@
 ### Available Widgets
 
 - <a href="https://github.com/ChaseRoth/LilWidgets/wiki/Progress-Widget">*Progress Widget*</a>
+- <a href="https://github.com/ChaseRoth/LilWidgets/wiki/Loading-Widget">Loading Widget</a>
 
 ### Coming Soon:
 
-- Loading Widget
 - Pie Chart Widget
 
 ## Most Recent Addition - Progress Widget

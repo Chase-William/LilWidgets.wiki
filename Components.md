@@ -1,4 +1,3 @@
-# Components
 This page contains the documentation for all the components that are used internally by the library. Lil Widgets is built primarily using a component model to reduce dependencies and code base complexity.
 
 

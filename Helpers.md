@@ -10,14 +10,14 @@ ViewRect provides information about the relationship between a given width and h
 | Name | Description |
 | ----------- | ----------- |
 | LimitingSpan| Indicates whether the width and height are equal in length or which is the smaller of the two.|
-| LimitingSpanLength| Indicates the Length of the limiting span given in the Update method parameters.|
+| LimitingSpanLength| Indicates the Length of the limiting span given in the *Update* method parameters.|
 
 ### Public Constructor(s)
 
 | Name | Parameter(s) | Description |
 | ---- | :----------: | ----------- |
 | ViewRect |  | Initializes a new instance of the ViewRect class. |
-| ViewRect | width, height | Initializes a new instance of the ViewRect class and passes the given parameters to the Update method for invocation. |
+| ViewRect | width, height | Initializes a new instance of the `ViewRect` class and passes the given parameters to the *Update* method for invocation. |
 
 ### Public Function(s)
 

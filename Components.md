@@ -5,21 +5,21 @@ This page contains the documentation for all the components that are used intern
 ## ViewRect
 The ViewRect’s provides information about the relationship between the width and height given. 
 
-### Public Properties
+### Public Propertie(s)
 
 | Name | Description |
 | ----------- | ----------- |
 | LimitingSpan| Indicates whether the width and height are equal in length or which is the smaller of the two.|
 | LimitingSpanLength| Indicates the Length of the limiting span given in the Update method parameters.|
 
-### Public Constructors
+### Public Constructor(s)
 
 | Name | Parameter(s) | Description |
 | ---- | :----------: | ----------- |
 | ViewRect |  | Initializes a new instance of the ViewRect class. |
 | ViewRect | width, height | Initializes a new instance of the ViewRect class and passes the given parameters to the Update method for invocation. |
 
-### Public Functions
+### Public Function(s)
 
 | Name | Parameter(s) | Return | Description |
 | ---- | :----------: | :----: | ----------- |
@@ -41,6 +41,4 @@ protected override void OnSizeAllocated(double width, double height)
 }
 ```
 
-If you are familiar with <a href="https://github.com/mono/SkiaSharp">SkiaSharp’s</a> `PaintSurface` then you know it provides the width and height in pixels. Xamarin’s OnSizeAllocated provides the width and height in density independent pixels. Therefore, you need to convert your width and height from DPI in *OnSizeAllocated* to pixels before you call *Update*.
-
-Rule(s): This class is independent from any unit of measurement. 
+If you are familiar with <a href="https://github.com/mono/SkiaSharp">SkiaSharp’s</a> `PaintSurface` then you know it provides the width and height in pixels. Xamarin’s *OnSizeAllocated* provides the width and height in density independent pixels. Therefore, you need to convert your width and height from DPI in *OnSizeAllocated* to pixels before you call *Update*.

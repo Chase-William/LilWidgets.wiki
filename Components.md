@@ -7,8 +7,10 @@ The ViewRect’s provides information about the relationship between the width a
 
 ### Public Properties
 
-- LimitingSpan: Indicates whether the width and height are equal in length or which is the smaller of the two.
-- LimitingSpanLength: Indicates the Length of the limiting span given in the Update method parameters.
+| Name | Description |
+| ----------- | ----------- |
+| LimitingSpan| Indicates whether the width and height are equal in length or which is the smaller of the two.|
+| LimitingSpanLength| Indicates the Length of the limiting span given in the Update method parameters.|
 
 ### Public Constructors
 

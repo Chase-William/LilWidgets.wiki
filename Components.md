@@ -14,10 +14,10 @@ The ViewRect’s provides information about the relationship between the width a
 
 ### Public Constructors
 
-| Name | Description |
+| Name | Parameter(s) | Description |
 | ----------------------- | ------ |
-| ViewRect() | Initializes a new instance of the ViewRect class. |
-| ViewRect(width, height) | Initializes a new instance of the ViewRect class and passes the given parameters to the Update method for invocation. |
+| ViewRect | | Initializes a new instance of the ViewRect class. |
+| ViewRect | width, height | Initializes a new instance of the ViewRect class and passes the given parameters to the Update method for invocation. |
 
 ### Public Functions
 

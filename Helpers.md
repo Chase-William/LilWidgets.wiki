@@ -3,7 +3,7 @@ This page contains the documentation for all the helpers that are used internall
 
 <a name="ViewRect"></a>
 ## ViewRect
-ViewRect provides information about the relationship between a given width and height. 
+`ViewRect` provides information about the relationship between a given width and height. 
 
 ### Public Propertie(s)
 
@@ -16,7 +16,7 @@ ViewRect provides information about the relationship between a given width and h
 
 | Name | Parameter(s) | Description |
 | ---- | :----------: | ----------- |
-| ViewRect |  | Initializes a new instance of the ViewRect class. |
+| ViewRect |  | Initializes a new instance of the `ViewRect` class. |
 | ViewRect | width, height | Initializes a new instance of the `ViewRect` class and passes the given parameters to the *Update* method for invocation. |
 
 ### Public Function(s)

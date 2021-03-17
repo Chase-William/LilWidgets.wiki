@@ -1,4 +1,4 @@
-This page contains the documentation for all the components that are used internally by the library. Lil Widgets is built primarily using a component model to reduce dependencies and code base complexity.
+This page contains the documentation for all the helpers that are used internally by the library. These helpers help reduce code redundancy by providing small testable classes.
 
 
 <a name="ViewRect"></a>

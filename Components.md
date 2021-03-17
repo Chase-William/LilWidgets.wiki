@@ -33,8 +33,8 @@ For example, you are drawing a circle inside a rectangle. You need the circle to
 ```cs
 protected override void OnSizeAllocated(double width, double height)
 {           
-base.OnSizeAllocated(width, height);
-viewRect.Update((float)width, (float)height);
+  base.OnSizeAllocated(width, height);
+  viewRect.Update((float)width, (float)height);
 }
 ```
 

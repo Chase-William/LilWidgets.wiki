@@ -34,11 +34,24 @@ For example, you are drawing a circle inside a rectangle. You need the circle to
 1. Retrieve the value stored in `ViewRect`’s *LimitingSpanLength* property to get the smaller span (limiting span).
 
 ```cs
+ViewRect viewRect = new ViewRect();
+
 protected override void OnSizeAllocated(double width, double height)
 {           
-  base.OnSizeAllocated(width, height);
-  viewRect.Update((float)width, (float)height);
+     base.OnSizeAllocated(width, height);
+     viewRect.Update((float)width, (float)height);
 }
 ```
 
 If you are familiar with <a href="https://github.com/mono/SkiaSharp">SkiaSharp’s</a> `PaintSurface` then you know it provides the width and height in pixels. Xamarin’s *OnSizeAllocated* provides the width and height in density independent pixels. Therefore, you need to convert your width and height from DPI in *OnSizeAllocated* to pixels before you call *Update*.
+
+```cs
+ViewRect viewRect = new ViewRect();
+
+protected override void OnSizeAllocated(double width, double height)
+{           
+     base.OnSizeAllocated(width, height);
+     // Util.DisplayUtil.DPI would be replace with your way for getting the current device's DPI
+     viewRect.Update((float)width * Util.DisplayUtil.DPI, (float)height * Util.DisplayUtil.DPI);
+}
+```

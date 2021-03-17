@@ -21,9 +21,9 @@ The ViewRect’s provides information about the relationship between the width a
 
 ### Public Functions
 
-| name | Parameter(s) | Return | Description |
+| Name | Parameter(s) | Return | Description |
 | ---- | ------------ | ------ | ----------- |
-| Update | width, height | Determines the limiting span and updates the *LimitingSpan* property. Also assigns the length of the limiting span to the *LimitingSpanLength* property. |
+| Update | width, height | void | Determines the limiting span and updates the *LimitingSpan* property. Also assigns the length of the limiting span to the *LimitingSpanLength* property. |
 
 Note: It is recommended that this function be called in *OnSizeAllocated* or *SizeChanged*.
 

@@ -3,7 +3,7 @@ This page contains the documentation for all the helpers that are used internall
 
 <a name="ViewRect"></a>
 ## ViewRect
-The ViewRect’s provides information about the relationship between the width and height given. 
+ViewRect provides information about the relationship between a given width and height. 
 
 ### Public Propertie(s)
 

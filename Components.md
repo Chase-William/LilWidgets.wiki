@@ -15,14 +15,14 @@ The ViewRect’s provides information about the relationship between the width a
 ### Public Constructors
 
 | Name | Parameter(s) | Description |
-| ---- | ------------ | ----------- |
+| ---- | :----------: | ----------- |
 | ViewRect |  | Initializes a new instance of the ViewRect class. |
 | ViewRect | width, height | Initializes a new instance of the ViewRect class and passes the given parameters to the Update method for invocation. |
 
 ### Public Functions
 
 | Name | Parameter(s) | Return | Description |
-| ---- | ------------ | ------ | ----------- |
+| ---- | :----------: | :----: | ----------- |
 | Update | width, height | void | Determines the limiting span and updates the *LimitingSpan* property. Also assigns the length of the limiting span to the *LimitingSpanLength* property. |
 
 Note: It is recommended that this function be called in *OnSizeAllocated* or *SizeChanged*.

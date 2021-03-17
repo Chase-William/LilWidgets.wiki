@@ -23,9 +23,7 @@ The ViewRect’s provides information about the relationship between the width a
 
 | Name | Parameter(s) | Return | Description |
 | ---- | :----------: | :----: | ----------- |
-| Update | width, height | void | Determines the limiting span and updates the *LimitingSpan* property. Also assigns the length of the limiting span to the *LimitingSpanLength* property. |
-
-Note: It is recommended that this function be called in *OnSizeAllocated* or *SizeChanged*.
+| Update | width, height | void | Determines the limiting span and updates the *LimitingSpan* property. Also assigns the length of the limiting span to the *LimitingSpanLength* property. It is recommended that this function be called in *OnSizeAllocated* or *SizeChanged*. |
 
 ### Example Use Case
 For example, you are drawing a circle inside a rectangle. You need the circle to only be as big as the smallest span (width, height). This is necessary so your circle does not clip off the view. Overriding the *OnSizeAllocated* method will allow you to be notified when the size of the view you are drawing in changes. Next, inside *OnSizeAllocated* add your *Update* method and pass in the width and height. Now inside your render function that invalidates when changes to the UI are made; You can use the `ViewRect` to easily get the smaller of the two sides. Simply use the *LimitingSpanLength* property to get the smaller of the two spans for your calculations.

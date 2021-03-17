@@ -1,4 +1,4 @@
-This page contains the documentation for all the helpers that are used internally by the library. These helpers help reduce code redundancy by providing small testable classes.
+This page contains the documentation for all the helpers that are used internally by the library. These helpers reduce code redundancy by providing small re-usable and testable classes.
 
 
 <a name="ViewRect"></a>

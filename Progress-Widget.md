@@ -39,9 +39,9 @@ A more customized implementation would look as follows:
 - <a href="#sc">ShadowColor</a>
 - <a href="#itv">IsTextVisible</a>
 - <a href="#d">Duration</a>
-- <a href="#sw">StrokeWidth</a>
+- <a href="#swp">StrokeWidthPercentage</a>
 - <a href="#tc">TextColor</a>
-- <a href="#tm">TextMargin</a>
+- <a href="#tmp">TextSizePercentage</a>
 
 <a name="ppv"></a>
 ### PercentProgressValue
@@ -73,12 +73,15 @@ The *IsTextVisible* property determines the visibility of the percentage text in
 
 The *Duration* property determines the time it takes in milliseconds for the animation to go from 0% to 100%. This means that if the duration is set to 2000 milliseconds and the *PercentProgressValue* changes by 50%; It will only take 1000 milliseconds to complete the animation.
 
-<a name="sw"></a>
-### StrokeWidth
+<a name="swp"></a>
+### StrokeWidthPercentage
 
-The *StrokeWidth* property determines the width of the arcs. 
+The *StrokeWidthPercentage* property determines the width of the arcs relative to its container.
 
-When resizing the widget the actual strokewidth being used behind the scene will change. A ratio/percentage of the provided strokewidth and the widgets total width is taken when the property is set. Therefore when resizing the actual strokewidth value being used can be changed to help keep the desired look.
+A percentage is used because when resizing the view (adjusting width/height, margin, padding) the strokewidth needs to change so that it keeps the desired look.
+
+#### Example
+Lets say you
 
 <a name="tc"></a>
 ### TextColor

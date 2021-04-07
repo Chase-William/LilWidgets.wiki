@@ -78,11 +78,7 @@ The *Duration* property determines the time it takes in milliseconds for the ani
 
 The *StrokeWidthPercentage* property determines the width of the arcs relative to its container.
 
-A percentage is used because when resizing the view (adjusting width/height, margin, padding) the strokewidth needs to change so that it keeps the desired look.
-
-#### Example
-Lets say you
-
+A percentage is used because it provides a simpler way of setting the size of the view. Once set, the percentage will never need to be updated from within the view. Whereas if a width in DPI was used, an implementation for the target width (WidthRequest) and actual width (Width) would be needed which can be seen in the standard Xamarin.Forms controls. A ratio would also need to be taken that would be used when changing the views bounds so the width could remain relative to the limiting dimension of the widget. This would keep the desired look and was how this project was originally implemented. After much thought and consideration, it was decided simpler is just sometimes better.
 <a name="tc"></a>
 ### TextColor
 
